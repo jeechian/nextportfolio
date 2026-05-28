@@ -46,7 +46,7 @@ const Intro = () => {
                         transition={{ duration: 1.2, ease: "easeOut" }}
                         className="text-sm md:text-lg"
                     >
-                        Diploma in Computer Science student from INTI International College Subang
+                        Bachelor Degree in Computer Science (AI) student from APU
                     </motion.p>
 
                     <br />

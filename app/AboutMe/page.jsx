@@ -42,12 +42,11 @@ const AboutMe = () => {
             transition={{ duration: 1.2, ease: "easeOut" }}
             className="pt-5 md:text-base"
           >
-            Motivated Computer Science student with hands-on experience in
-            programming (C++, Java, Python, R, SQL), database management,
-            cybersecurity knowledge, and game development. Demonstrates strong
-            leadership and communication skills, with proficiency in English,
-            Chinese, and Malay. Experienced in sharing knowledge through alumni
-            events and with transportation flexibility.
+            Computer Science (AI) student with a strong interest in data analytics
+            and software development. Skilled in machine learning, object
+            oriented programming, data structures, SQL, and JavaScript. Seeking
+            an opportunity to apply technical knowledge and gain practical
+            experience in data analytics or software development roles.
           </motion.p>
 
           <motion.h2
